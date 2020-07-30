@@ -1,4 +1,3 @@
-# Help Documentation
 Welcome to the "Help Desk" for the NC Data Dashboard on GitHub.  If you have a question about the code, it will (hopefully) be answered here.  Have a question that you cannot find an answer for? Please submit and issue and we will get to it as soon as we can.<br /><br />If you have questions about the [NC Data Dashboard](https://www.wcu.edu/engage/regional-development/data-dashboard.aspx) or [Western Carolina University](wcu.edu), please select one to learn more.
 *** 
 ### Table of Contents
