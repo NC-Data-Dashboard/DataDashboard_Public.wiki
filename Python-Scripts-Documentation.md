@@ -1,4 +1,3 @@
-# Python Scripts Documentation
 ### Author Info
 [Nathan Young](www.linkedin.com/in/nathayoung)<br />[NC Data Dashboard](https://www.wcu.edu/engage/regional-development/data-dashboard.aspx)<br />[Western Carolina University](wcu.edu)
 ***
